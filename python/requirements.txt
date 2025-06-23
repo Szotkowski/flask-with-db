@@ -1,0 +1,4 @@
+flask==2.3.3
+flask-dotenv==0.1.2
+mariadb==1.1.7
+python-dotenv==1.0.1
